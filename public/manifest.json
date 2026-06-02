@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "接口采集后台",
+  "description": "采集页面 fetch/XHR 请求并在插件后台查看 HTTP 报文、参数、响应和请求头。",
+  "version": "0.1.0",
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "接口采集后台"
+  },
+  "options_page": "index.html",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["injected.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
