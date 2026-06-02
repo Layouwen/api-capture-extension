@@ -1,5 +1,6 @@
 {
   "name": "api-capture-extension",
+  "description": "Captures page fetch/XHR requests so you can inspect HTTP messages, parameters, responses, and headers in the extension dashboard. 采集页面 fetch/XHR 请求并在插件后台查看 HTTP 报文、参数、响应和请求头。",
   "version": "0.1.0",
   "private": true,
   "type": "module",

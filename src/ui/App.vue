@@ -235,8 +235,12 @@ onMounted(async () => {
             <Database :size="20" />
           </div>
           <div>
-            <h1 class="text-xl font-semibold tracking-normal text-neutral-950">接口采集后台</h1>
-            <p class="text-sm text-neutral-500">本地记录 fetch / XHR 请求与响应内容</p>
+            <h1 class="text-xl font-semibold tracking-normal text-neutral-950">
+              API Capture Dashboard · 接口采集后台
+            </h1>
+            <p class="text-sm text-neutral-500">
+              Records fetch / XHR requests and responses locally. 本地记录 fetch / XHR 请求与响应内容
+            </p>
           </div>
         </div>
         <div class="flex items-center gap-2">
